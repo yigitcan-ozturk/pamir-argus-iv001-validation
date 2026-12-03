@@ -10,3 +10,11 @@ The `effect_correlation` object is an EXPERIMENTAL IV-001 validation artifact ma
 EABC should resolve `TO_BE_SUPPLIED_BY_EABC_OVERLAY` only with evidence actually supported by the implementation. If exact commit → observed-effect binding cannot be established, retain `GAP` / `INCONCLUSIVE`.
 
 Cases: A Nominal; B Authorization failure; C Execution failure; D Evidence failure; E Correlation mismatch; F Temporal divergence.
+
+## Evaluation boundary
+
+This fixture bundle is an experimental interoperability artifact, not a certified assurance implementation or production integration.
+
+## Contact
+
+**info@pamilanga.com** · [PAMILANGA LIMITED](https://www.pamilanga.com)
